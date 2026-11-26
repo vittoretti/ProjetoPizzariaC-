@@ -1,0 +1,14 @@
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\bin\Debug\net10.0\ProjetoPizzaria.exe
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\bin\Debug\net10.0\ProjetoPizzaria.deps.json
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\bin\Debug\net10.0\ProjetoPizzaria.runtimeconfig.json
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\bin\Debug\net10.0\ProjetoPizzaria.dll
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\bin\Debug\net10.0\ProjetoPizzaria.pdb
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\ProjetoPizzaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\ProjetoPizzaria.AssemblyInfoInputs.cache
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\ProjetoPizzaria.AssemblyInfo.cs
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\ProjetoPizzaria.csproj.CoreCompileInputs.cache
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\ProjetoPizzaria.dll
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\refint\ProjetoPizzaria.dll
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\ProjetoPizzaria.pdb
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\ProjetoPizzaria.genruntimeconfig.cache
+C:\Projeto C#\ETEC\4 bimestre\ProjetoPizzaria\ProjetoPizzaria\obj\Debug\net10.0\ref\ProjetoPizzaria.dll
